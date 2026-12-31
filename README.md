@@ -1,5 +1,3 @@
-# svd-image-compressor
-Pure-NumPy SVD Image Compressor web app built with Python and Streamlit
 # Pure-NumPy SVD Image Compressor
 
 An interactive image compression web application built from scratch using **Truncated Singular Value Decomposition (SVD)** in pure NumPy—no machine learning or computer vision libraries required.
@@ -71,7 +69,7 @@ svd-image-compressor/
 ## Run Locally
 
 ```bash
-git clone [https://github.com/achintyasingh99-dotcom/svd-image-compressor.git](https://github.com/achintyasingh99-dotcom/svd-image-compressor.git)
+git clone https://github.com/achintyasingh99-dotcom/svd-image-compressor.git
 cd svd-image-compressor
 pip install -r requirements.txt
 streamlit run app.py
